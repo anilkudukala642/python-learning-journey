@@ -41,3 +41,22 @@ python-learning-journey/
 Build strong Python programming fundamentals and gradually develop skills in software engineering and AI applications.
 
 **Learning one day at a time!** 🚀
+
+
+## Day 02 – Python Data Types & User Input
+
+**Topics Covered:**
+- Python Basic Data Types: `str`, `int`, `float`, `bool`
+- Lists and List Operations
+- `sum()` and `len()` functions
+- User Input using `input()`
+- Type Conversion: `int()`, `float()`, `str()`
+- String Concatenation
+- Basic Mathematical Operations
+- Practical Product Billing Program
+
+**Files:**
+- `Day-02/day2_datatypes.py`
+- `Day-02/day2_user_input.py`
+
+**Status:** Completed ✅
